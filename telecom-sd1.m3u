@@ -245,10 +245,6 @@ http://192.168.2.1:4022/rtp/239.21.2.33:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.2.35:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN阿语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN阿语.png" group-title="🌍 国际频道" tvg-chno="406" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000356/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",CGTN阿语
 http://192.168.2.1:4022/rtp/239.21.2.34:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="山东电视台" tvg-name="山东电视台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视.png" group-title="🏠 山东省级" tvg-chno="501" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL10000301/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",山东电视台
-http://192.168.2.1:4022/rtp/239.21.1.87:5002?fcc=150.138.8.132:8027
-http://192.168.2.1:4022/rtp/239.21.2.26:5002?fcc=150.138.8.132:8027
-http://192.168.2.1:4022/rtp/239.21.2.158:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="山东齐鲁" tvg-name="山东齐鲁" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东齐鲁.png" group-title="🏠 山东省级" tvg-chno="502" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL10000313/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",山东齐鲁
 http://192.168.2.1:4022/rtp/239.21.1.134:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东新闻.png" group-title="🏠 山东省级" tvg-chno="503" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL10000314/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",山东新闻
