@@ -229,11 +229,8 @@ http://192.168.2.1:4022/rtp/239.21.2.8:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.2.177:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="NBL" tvg-name="NBL" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NBL.png" group-title="🎬 特色频道" tvg-chno="340" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000364/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",NBL
 http://192.168.2.1:4022/rtp/239.21.2.77:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="NBL" tvg-name="NBL" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NBL.png" group-title="🎬 特色频道" tvg-chno="341" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL10000671/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",NBL
 http://192.168.2.1:4022/rtp/239.21.1.51:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="NBL" tvg-name="NBL" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NBL.png" group-title="🎬 特色频道" tvg-chno="342" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL20000012/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",NBL
 http://192.168.2.1:4022/rtp/239.21.2.157:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="NBL" tvg-name="NBL" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NBL.png" group-title="🎬 特色频道" tvg-chno="343" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL20000012/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",NBL
 http://192.168.2.1:4022/rtp/239.21.2.201:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="CCTV4美洲" tvg-name="CCTV-4 美洲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4美洲.png" group-title="🌍 国际频道" tvg-chno="401" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000351/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",CCTV-4 美洲
 http://192.168.2.1:4022/rtp/239.21.2.29:5002?fcc=150.138.8.132:8027
@@ -279,7 +276,6 @@ http://192.168.2.1:4022/rtp/239.21.1.169:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.1.112:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="济南综合" tvg-name="济南综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南综合.png" group-title="🏙️ 市级频道" tvg-chno="601" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000312/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",济南综合
 http://192.168.2.1:4022/rtp/239.21.1.94:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="济南综合" tvg-name="济南综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南综合.png" group-title="🏙️ 市级频道" tvg-chno="602" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000312/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",济南综合
 http://192.168.2.1:4022/rtp/239.21.1.62:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="济南生活" tvg-name="济南生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南生活.png" group-title="🏙️ 市级频道" tvg-chno="603" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000063/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",济南生活
 http://192.168.2.1:4022/rtp/239.21.1.64:5002?fcc=150.138.8.132:8027
@@ -377,7 +373,6 @@ http://192.168.2.1:4022/rtp/239.21.2.57:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.2.58:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="崂山综合" tvg-name="崂山综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/崂山综合.png" group-title="🏘️ 县级频道" tvg-chno="708" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001022/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",崂山综合
 http://192.168.2.1:4022/rtp/239.21.1.223:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="崂山综合" tvg-name="崂山综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/崂山综合.png" group-title="🏘️ 县级频道" tvg-chno="709" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001022/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",崂山综合
 http://192.168.2.1:4022/rtp/239.21.2.122:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="胶州综合" tvg-name="胶州综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/胶州综合.png" group-title="🏘️ 县级频道" tvg-chno="710" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001074/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",胶州综合
 http://192.168.2.1:4022/rtp/239.21.2.60:5002?fcc=150.138.8.132:8027
@@ -411,7 +406,6 @@ http://192.168.2.1:4022/rtp/239.21.2.56:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.1.229:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="海阳综合" tvg-name="海阳综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海阳综合.png" group-title="🏘️ 县级频道" tvg-chno="725" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001091/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",海阳综合
 http://192.168.2.1:4022/rtp/239.21.2.64:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="海阳综合" tvg-name="海阳综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海阳综合.png" group-title="🏘️ 县级频道" tvg-chno="726" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001093/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",海阳综合
 http://192.168.2.1:4022/rtp/239.21.2.68:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="海阳综艺" tvg-name="海阳综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/海阳综艺.png" group-title="🏘️ 县级频道" tvg-chno="727" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001092/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",海阳综艺
 http://192.168.2.1:4022/rtp/239.21.2.65:5002?fcc=150.138.8.132:8027
