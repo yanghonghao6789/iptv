@@ -228,8 +228,8 @@ http://192.168.2.1:4022/rtp/239.21.2.8:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="证券服务" tvg-name="证券服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/证券服务.png" group-title="🎬 特色频道" tvg-chno="339" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000672/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",证券服务
 http://192.168.2.1:4022/rtp/239.21.2.177:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="NBL" tvg-name="NBL" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NBL.png" group-title="🎬 特色频道" tvg-chno="340" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000364/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",NBL
-http://192.168.2.1:4022/rtp/239.21.2.77:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.1.51:5002?fcc=150.138.8.132:8027
+http://192.168.2.1:4022/rtp/239.21.2.77:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.2.157:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.2.201:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CGTN.png" group-title="🌍 国际频道" tvg-chno="401" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000352/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",CGTN
@@ -524,7 +524,6 @@ http://192.168.2.1:4022/rtp/239.21.1.219:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.2.61:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="冠县综合" tvg-name="冠县综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/冠县综合.png" group-title="🏘️ 县级频道" tvg-chno="787" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001040/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",冠县综合
 http://192.168.2.1:4022/rtp/239.21.1.250:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="冠县综合" tvg-name="冠县综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/冠县综合.png" group-title="🏘️ 县级频道" tvg-chno="788" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001040/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",冠县综合
 http://192.168.2.1:4022/rtp/239.21.2.149:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="惠民综合" tvg-name="惠民综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/惠民综合.png" group-title="🏘️ 县级频道" tvg-chno="789" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001009/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",惠民综合
 http://192.168.2.1:4022/rtp/239.21.1.181:5002?fcc=150.138.8.132:8027
@@ -550,15 +549,3 @@ http://192.168.2.1:4022/rtp/239.21.2.141:5002?fcc=150.138.8.132:8027
 http://192.168.2.1:4022/rtp/239.21.1.246:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-id="临朐综合" tvg-name="临朐综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/临朐综合.png" group-title="🏘️ 县级频道" tvg-chno="800" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001085/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",临朐综合
 http://192.168.2.1:4022/rtp/239.21.2.62:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="山东综合广播" tvg-name="山东综合广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东综合广播.png" group-title="⏸️ 备用频道" tvg-chno="801" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00004008/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",山东综合广播
-http://192.168.2.1:4022/rtp/239.21.2.36:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="山东经济广播" tvg-name="山东经济广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东经济广播.png" group-title="⏸️ 备用频道" tvg-chno="802" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00003001/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",山东经济广播
-http://192.168.2.1:4022/rtp/239.21.2.148:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="山东交通广播" tvg-name="山东交通广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东交通广播.png" group-title="⏸️ 备用频道" tvg-chno="803" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00003002/index.m3u8?startTime=${(b)10}&endTime=${(e)10}",山东交通广播
-http://192.168.2.1:4022/rtp/239.21.2.151:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-id="九屏" tvg-name="九屏" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/九屏同看.png" group-title="⏸️ 备用频道" tvg-chno="804" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221226598/10000100000000060000000003878453_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",九屏
-http://192.168.2.1:4022/rtp/239.21.1.203:5002?fcc=150.138.8.132:8027
-
-# Generated by ISEP
-# Saved at: 2026-12-27 23:57:07
-# GitHub: https://github.com/sumingyd/guangyu
